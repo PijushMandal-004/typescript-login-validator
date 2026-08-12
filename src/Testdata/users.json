@@ -1,0 +1,42 @@
+[
+    {
+        "username": "john_doe",
+        "email": "john@example.com",
+        "password": "Password123"
+    },
+    {
+        "username": "ab",
+        "email": "ab@example.com",
+        "password": "Password123"
+    },
+    {
+        "username": "alice",
+        "email": "aliceexample.com",
+        "password": "Password123"
+    },
+    {
+        "username": "robert",
+        "email": "robert@example.com",
+        "password": "12345"
+    },
+    {
+        "username": "",
+        "email": "",
+        "password": ""
+    },
+    {
+        "username": "pj",
+        "email": "example@look.com",
+        "password": "password123"
+    },
+    {
+        "username": "pijush mandal",
+        "email": "user@example.com",
+        "password": "Pijush12345@"
+    },
+    {
+        "username": "pj",
+        "email": "invalidemail.com",
+        "password": "invalid"
+    }
+]
